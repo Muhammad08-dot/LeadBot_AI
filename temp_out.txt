@@ -1,0 +1,1266 @@
+{
+  "search_metadata": {
+    "id": "6a44d71e2ddc43c601f59588",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/SOySG0MUbHDh6eb7E8yFlQ/6a44d71e2ddc43c601f59588.json",
+    "created_at": "2026-07-01 09:00:14 UTC",
+    "processed_at": "2026-07-01 09:00:14 UTC",
+    "google_maps_url": "https://www.google.com/maps/search/software+houses+in+Lahore%2C+Pakistan//data=!3m1!4b1!4m2!2m1!6e5?hl=en",
+    "raw_html_file": "https://serpapi.com/searches/SOySG0MUbHDh6eb7E8yFlQ/6a44d71e2ddc43c601f59588.html",
+    "prettify_html_file": "https://serpapi.com/searches/SOySG0MUbHDh6eb7E8yFlQ/6a44d71e2ddc43c601f59588.prettify",
+    "total_time_taken": 2.29
+  },
+  "search_parameters": {
+    "engine": "google_maps",
+    "type": "search",
+    "q": "software houses in Lahore, Pakistan",
+    "google_domain": "google.com",
+    "hl": "en",
+    "start": 0
+  },
+  "search_information": {
+    "local_results_state": "Results for exact spelling",
+    "query_displayed": "software houses in Lahore, Pakistan"
+  },
+  "local_results": [
+    {
+      "position": 1,
+      "title": "IT Genesis -- The Best Software House in Lahore | The Best Software Company in Lahore | Software House in Lahore",
+      "place_id": "ChIJRYFyhBwEGTkRrpI8Y2zuzdM",
+      "data_id": "0x3919041c84728145:0xd3cdee6c633c92ae",
+      "data_cid": "15262116861517271726",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x3919041c84728145%3A0xd3cdee6c633c92ae&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x3919041c84728145%3A0xd3cdee6c633c92ae&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.5201335,
+        "longitude": 74.3223775
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJRYFyhBwEGTkRrpI8Y2zuzdM",
+      "provider_id": "/g/11fz9zxb6w",
+      "rating": 4.8,
+      "reviews": 177,
+      "type": "Software company",
+      "types": [
+        "Software company"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company"
+      ],
+      "address": "Office No. 32-A, Gohar Center, Wahdat Rd, Muslim Town, Lahore, 54000, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 10 pm",
+      "hours": "Open · Closes 10 pm",
+      "operating_hours": {
+        "wednesday": "9 am–10 pm",
+        "thursday": "9 am–10 pm",
+        "friday": "9 am–10 pm",
+        "saturday": "9 am–6 pm",
+        "sunday": "Closed",
+        "monday": "9 am–10 pm",
+        "tuesday": "9 am–10 pm"
+      },
+      "phone": "+92 301 9105640",
+      "website": "http://www.itgenesis.net/",
+      "extensions": [
+        {
+          "accessibility": [
+            "Wheelchair-accessible car park",
+            "Wheelchair-accessible entrance"
+          ]
+        }
+      ],
+      "user_review": "\"Highly recommend them for anyone looking for reliable software development\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEM34II6dJkkiE5BxKQR94RV10ww-0c8iaNIV2S9mzNF9z1SkvhA-yN_Y78R1QqLj26GvULpvfHvDUD7xCMAGHqbbRYb8cirhYD4-PR7KJ2JduSwOhKLEt6M6K7qDJ5iipQuL3H=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/ti6UcnicHcRJDoIwAADAF1XKIouJBxSUXSmBhJORirSiLLaA8kHf4G9MnMN8P4Tzjq0E4U7kRdW21b0cWPnEbcPLhi9w-xCqjgHMABPMYxTXph3KiuuqF6-uqb3cvPwYGQrKRDhNAGKdniM3kxLjMUc7YxaTeiQmeEenXNORGPfBTVL3Yxp049UZrdTSXtvQ3Dt9UaC80DF9ktxSwBFpvid5lyGZDsQPbK6Gqq_1lrektIuHQHbWkwghBOQ_Bs0PYVNCAQ"
+    },
+    {
+      "position": 2,
+      "title": "IT Genesis - - Software House in Lahore - - Software company in Lahore / Software house in Gulberg",
+      "place_id": "ChIJwQXuQsQFGTkR4YfinUGxUHA",
+      "data_id": "0x391905c442ee05c1:0x7050b1419de287e1",
+      "data_cid": "8093163425764640737",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x391905c442ee05c1%3A0x7050b1419de287e1&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x391905c442ee05c1%3A0x7050b1419de287e1&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.5156596,
+        "longitude": 74.34116949999999
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJwQXuQsQFGTkR4YfinUGxUHA",
+      "provider_id": "/g/11g0hm9s35",
+      "rating": 4.9,
+      "reviews": 63,
+      "type": "Software company",
+      "types": [
+        "Software company",
+        "Website designer"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company",
+        "website_designer"
+      ],
+      "address": "IT Tower, 111 Hali Rd, Block E1 Block E 1 Gulberg III, Lahore, 54000, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 5 pm",
+      "hours": "Open · Closes 5 pm",
+      "operating_hours": {
+        "wednesday": "7 am–5 pm",
+        "thursday": "7 am–4:30 pm",
+        "friday": "8 am–5 pm",
+        "saturday": "9 am–1:30 pm",
+        "sunday": "Closed",
+        "monday": "9:30 am–5 pm",
+        "tuesday": "9:30 am–7 pm"
+      },
+      "phone": "+92 308 4926007",
+      "website": "https://itgenesis.net/",
+      "user_review": "\"Amazing service, professional staff, and top-quality development work.\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEDuh3C3GMG_UrHVPlemBBqk3MHJP1V-MC1CiwZu6NHzwYvqcrHcHnLqVMYtMXEKSmzGyTfWMVZWRQAFVpjw3UccywuT-jr7WDN1cn9S-UYqrHijNwqvEk6W4FdFBnHxKa4cgo=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/sar2AXicHcTbboIwGADgJ6pAajRb4gUg0OhK8EAZ3hjziyCHlh6w0wfcO-xtTPZdfH-_jTGj_nScvsGzWoi6ryZdKRDcVNzMQAxOPWoEGmnHz9Jd50frqcEhTmhyzhVhWV8NQSA7TMkm8xiioRfe7WlapORly4cERYDwL8loaeh3tD0Mr-R5vBWUnYr9zo_Z2FqcAzztdEStWhbr1AP-cUB5KRW5t6mVj6hbFPP4Ggec_Gwvc6jFynqu66Lmf0D8DRFURLg"
+    },
+    {
+      "position": 3,
+      "title": "REX Technologies | Software Company in Lahore",
+      "place_id": "ChIJabZ4LmsBGTkRCJRMNScg52c",
+      "data_id": "0x3919016b2e78b669:0x67e72027354c9408",
+      "data_cid": "7486988258296763400",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x3919016b2e78b669%3A0x67e72027354c9408&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x3919016b2e78b669%3A0x67e72027354c9408&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.4406438,
+        "longitude": 74.26753459999999
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJabZ4LmsBGTkRCJRMNScg52c",
+      "provider_id": "/g/11r7xdht3c",
+      "rating": 4.5,
+      "reviews": 66,
+      "type": "Software company",
+      "types": [
+        "Software company",
+        "Internet marketing service",
+        "Website designer"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company",
+        "internet_marketing_service",
+        "website_designer"
+      ],
+      "address": "2nd Floor, 646 Khayaban-e-Jinnah, Iqbal Avenue Cooperative Housing Society - Phase I Airline Society, Lahore, 54000, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 6 pm",
+      "hours": "Open · Closes 6 pm",
+      "operating_hours": {
+        "wednesday": "9 am–6 pm",
+        "thursday": "9 am–6 pm",
+        "friday": "9 am–6 pm",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "monday": "9 am–6 pm",
+        "tuesday": "9 am–6 pm"
+      },
+      "phone": "+92 313 7398324",
+      "website": "https://www.rextech.pk/",
+      "extensions": [
+        {
+          "service_options": [
+            "Online appointments",
+            "On-site services"
+          ]
+        },
+        {
+          "amenities": [
+            "Gender-neutral toilets"
+          ]
+        },
+        {
+          "parking": [
+            "Free multi-storey car park",
+            "Free of charge street parking",
+            "Free parking lot",
+            "On-site parking",
+            "Paid multi-storey car park"
+          ]
+        }
+      ],
+      "unsupported_extensions": [
+        {
+          "accessibility": [
+            "Wheelchair-accessible entrance"
+          ]
+        }
+      ],
+      "service_options": {
+        "online_appointments": true,
+        "on_site_services": true
+      },
+      "user_review": "\"They are reliable, responsive, and results-driven.\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGn0trU84avZ3aTP6KfqyDGT_3Oz7Iq2Hp292DSfu2N5n5uf9-nZ8Mwcc37f6a8OIDwtNJSITHTFfoL9lWd67aYMLTqecoD7ryAF118iacrTexwwubZfNggCTA5PrcTlnIyJgwAPimNbxBg=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/flEJ_XicHcTbTsIwGADgJyo7sZOJF8UFGEKZoca4G1N-24442q3tLPMlveZtTPwuvvtv59xgH4Kg75KF1Fr2fLLcgFaOK7cAfQ3kYBFYZAPckJcvvFGhM6_Fkn23CaNN9izGudrQj-T4k9djvB3iMq5OYopJqtJJlEi1xcEDJLnIWHGsK-_I7lTTLV0LvS_7t88sZ--HPR056Co3M15HUXFhYCi_eT-dW0GkfKI4bQzQXtXzTnrcXK7kfFvJRx-FYYi6_wGpPyMXRv4"
+    },
+    {
+      "position": 4,
+      "title": "IT Genesis/The Best Software house in lahore/We deals all types of software/websites",
+      "place_id": "ChIJSQvES-sFGTkRqiKCt0ETMrA",
+      "data_id": "0x391905eb4bc40b49:0xb0321341b78222aa",
+      "data_cid": "12696231472483410602",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x391905eb4bc40b49%3A0xb0321341b78222aa&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x391905eb4bc40b49%3A0xb0321341b78222aa&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.520338,
+        "longitude": 74.3243196
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJSQvES-sFGTkRqiKCt0ETMrA",
+      "provider_id": "/g/11g2v_m9pf",
+      "rating": 4.6,
+      "reviews": 95,
+      "type": "Software company",
+      "types": [
+        "Software company"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company"
+      ],
+      "address": "Office 19 4th floor Gohar center Near muslam Town Mor, Muslam, Town, Lahore, 54000, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 5 pm",
+      "hours": "Open · Closes 5 pm",
+      "operating_hours": {
+        "wednesday": "9 am–5 pm",
+        "thursday": "9 am–5 pm",
+        "friday": "9 am–5 pm",
+        "saturday": "9 am–5 pm",
+        "sunday": "Closed",
+        "monday": "9 am–5 pm",
+        "tuesday": "9 am–5 pm"
+      },
+      "phone": "+92 308 4926007",
+      "website": "https://www.itgenesis.net/",
+      "user_review": "\"best software house in lahore\nAmazing and very fast projects\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEz7ZsUHvmjidvrekMyWWLaqGLgqdAT1UOOg-r-7VjFYEPgt1H2_DuNldpxDUkLcR3YwPOV2HiPEglpuYPJwyXbQTWw3-VLRsvfqT7vIsJ6hjDuN-rHeD5wZ3iXIY8GRXDYaxSm-w=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/A_S-YnicHcvJjoIwGADgJ_pZJIqZZA4kMCJBqQxbvRin1LJvLVTnDecRfBvNXL7b9_wrhBj4h6o2haGwvmcNnTmdSN8J2gmF9K3KBg6EA1ctdDzVlvNrnnnsLm1V5stE68MjTf3ruPPZmFuRHgcBgwnMpPrCDmJCd1cXez42-XC349onoYElCpKVWyKHNcOMkScf2c8pSqUBiR_y5TZG5rLn3qao3hEml9preTbKbI-3uzCz8fX-3YL8lLqmaVD8S6B7AWdLRkg"
+    },
+    {
+      "position": 5,
+      "title": "Techlogix Pakistan (Pvt.) Ltd.",
+      "place_id": "ChIJJxACX7UEGTkRtUvGGNIExME",
+      "data_id": "0x391904b55f021027:0xc1c404d218c64bb5",
+      "data_cid": "13962290045160672181",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x391904b55f021027%3A0xc1c404d218c64bb5&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x391904b55f021027%3A0xc1c404d218c64bb5&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.560747,
+        "longitude": 74.3351054
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJJxACX7UEGTkRtUvGGNIExME",
+      "provider_id": "/g/124t364mq",
+      "rating": 4.5,
+      "reviews": 236,
+      "type": "Software company",
+      "types": [
+        "Software company"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company"
+      ],
+      "address": "39 Empress Road, Commercial Area Garhi Shahu, Lahore, 54000, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 6:30 pm",
+      "hours": "Open · Closes 6:30 pm",
+      "operating_hours": {
+        "wednesday": "9:15 am–6:30 pm",
+        "thursday": "9:15 am–6:30 pm",
+        "friday": "9:15 am–6:30 pm",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "monday": "9:15 am–6:30 pm",
+        "tuesday": "9:15 am–6:30 pm"
+      },
+      "phone": "+92 42 111 859 859",
+      "website": "http://www.techlogix.com/",
+      "user_review": "\"best software house for Financial services learning\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHFiIgrRZgAc8tDvpvBGVeg7yEsQXCU9slUpfeQWrNg9UoK1it441eR3_ZYvYdIx9vkDqIBtWwQ-eKlZaHb1gtWRPz0kJXyehpd3UzLKhkvVLIPVYCUbNcC4nzoq0vgE2LS1CbN=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/qUnpJHicHcTdboIwGADQJ6q0g8RhsgvEPwYhwFIQbozU-tWAtNKuTl5wz-DbmHguzvNfGKP0wnF64c5ASuj5r-Yjk4Phg5kxeXVAacQ00k6QpXkX7DaXCMaigYB9mpVVdrktOcwfa53vQ-rrnqozz6sxBZ_KmFyM5xFeuIemtvUp-vNtt7pFS1Pdc8TjvjnuWgKmKrIJd9_7Bxfq5NIpiUVnyyTKyjqkbcpCb5jkDVtYfyQ_JGzTrzvBGCPxnqHhBcYkRZY"
+    },
+    {
+      "position": 6,
+      "title": "Quaid Soft ® | A Real Estate Software - Housing Scheme Software Company in Lahore Pakistan",
+      "place_id": "ChIJ-QpOhogBCmkRNs8OlphoSyU",
+      "data_id": "0x690a0188864e0af9:0x254b6898960ecf36",
+      "data_cid": "2687356607218503478",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x690a0188864e0af9%3A0x254b6898960ecf36&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x690a0188864e0af9%3A0x254b6898960ecf36&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.514106799999997,
+        "longitude": 74.3435721
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJ-QpOhogBCmkRNs8OlphoSyU",
+      "provider_id": "/g/11s745jw1g",
+      "rating": 5,
+      "reviews": 14,
+      "type": "Software company",
+      "types": [
+        "Software company",
+        "Automation company",
+        "Housing development"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company",
+        "automation_company",
+        "housing_development"
+      ],
+      "address": "Office No. 325, 3rd Floor, Al Hafeez Shopping Mall, Main Blvd Gulberg, Block D1 |||, Lahore, 54660, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 6 pm",
+      "hours": "Open · Closes 6 pm",
+      "operating_hours": {
+        "wednesday": "10 am–6 pm",
+        "thursday": "10 am–6 pm",
+        "friday": "10 am–6 pm",
+        "saturday": "10 am–6 pm",
+        "sunday": "Closed",
+        "monday": "10 am–6 pm",
+        "tuesday": "10 am–6 pm"
+      },
+      "phone": "+92 321 4812006",
+      "website": "https://www.quaidsoft.com/",
+      "extensions": [
+        {
+          "service_options": [
+            "Online appointments",
+            "On-site services"
+          ]
+        }
+      ],
+      "service_options": {
+        "online_appointments": true,
+        "on_site_services": true
+      },
+      "user_review": "\"Amazing and perfect software for building & housing projects.\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHZXoRCv_CilkTb1t0rmIiABcxqMfVCHDSvSbKeTWEVv3paJ4XcQ3ApCXPrybC3A2Wp1HIMCfzDKb59FnAT3u9LOCBZjcus4AHzMnBDwlhRbhB-WkMjqra3Cjdgp50CCsFafl7__g=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/t5Ub-XicHcTdboIwGADQJ6qUVbO4ZBflYwbn8JcI8YbQDlqhtpUW3HzDPYJvY7JzcR5_0nvr3oJASTIRxghVD67uudG-1n7CzSUQ1iHukAvodr3raHIqzB7GEs6qy1jocX9ZnmnEf65pc4QkPowHtqqz_OM4Elt9Tgu-I9RCse1_GRD6ktswWabQ3OMVm80XmmZkmH9tIDq1fHBTmtxTHcU3JfdMRijv0vbaVwTab2FnGMAtqka9lqV4v4UYYyT_50g_Ad4KRQQ"
+    },
+    {
+      "position": 7,
+      "title": "Bit Technologies Lahore- Software House - Website Development - SEO Services - IT Company",
+      "place_id": "ChIJ2ex-08EJGTkRSxcOGnxB0Js",
+      "data_id": "0x391909c1d37eecd9:0x9bd0417c1a0e174b",
+      "data_cid": "11227545872303527755",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x391909c1d37eecd9%3A0x9bd0417c1a0e174b&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x391909c1d37eecd9%3A0x9bd0417c1a0e174b&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.471750699999998,
+        "longitude": 74.4115322
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJ2ex-08EJGTkRSxcOGnxB0Js",
+      "provider_id": "/g/11sdxh9nhh",
+      "rating": 4.9,
+      "reviews": 54,
+      "type": "Software company",
+      "types": [
+        "Software company",
+        "Marketing agency",
+        "Website designer"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company",
+        "marketing_agency",
+        "website_designer"
+      ],
+      "address": "SBASSE basement, LUMS, Sector U DHA Phase 3, Lahore, 54792, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open 24 hours",
+      "hours": "Open 24 hours",
+      "operating_hours": {
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours"
+      },
+      "phone": "+92 309 5245704",
+      "website": "https://bittechnologies.co/",
+      "extensions": [
+        {
+          "service_options": [
+            "Online appointments",
+            "On-site services"
+          ]
+        },
+        {
+          "accessibility": [
+            "Wheelchair-accessible car park",
+            "Wheelchair-accessible entrance"
+          ]
+        }
+      ],
+      "service_options": {
+        "online_appointments": true,
+        "on_site_services": true
+      },
+      "user_review": "\"Their team is highly skilled, creative, and professional.\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHdJ9IyyC_vcjiyUX5nBQ4dHPcMfcoEtOGQquECAzOesRRFu2qPfu_cStqZhR1C_UWaAGsqYbq2Ls6iwCHaZL82aVdcRABbWZMEZDQp9ZorWRkPmznB-rdjS66fJHLY2CPjHwg=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/_4CMwnicHcTdboIwGADQJ6ogc0SX7KJ0aDWopcahvSH48SdqS2kZwQf0HfY2S3Yuzu-rtrY1H45zr98mlVLVvehN0YGStpB2AurhVK1BYJBxMNvFN0zzzWI9jiT9geY6Hk_vMohnOWWwLUGFdr-KdR8S_NwXhvNl72lW9ikcrBY1n5L0mGR4ZfT5or3I-NeB0ExEcy_7zoHj4JKIbSi-4nYhVJfwG3s8ZYC6vDn4frmh0dkjrKFD9TlMXddF9f-A5B9_a0UX"
+    },
+    {
+      "position": 8,
+      "title": "Jewellery Software House in Lahore,Pakistan",
+      "place_id": "ChIJZ2pMrmAbGTkRt7DBItRUTdg",
+      "data_id": "0x39191b60ae4c6a67:0xd84d54d422c1b0b7",
+      "data_cid": "15586207155492073655",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x39191b60ae4c6a67%3A0xd84d54d422c1b0b7&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x39191b60ae4c6a67%3A0xd84d54d422c1b0b7&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.582528,
+        "longitude": 74.317154
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJZ2pMrmAbGTkRt7DBItRUTdg",
+      "provider_id": "/g/11csb273pj",
+      "rating": 4.6,
+      "reviews": 111,
+      "unclaimed_listing": true,
+      "type": "Software company",
+      "types": [
+        "Software company"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company"
+      ],
+      "address": "Office No # 1 First Fluor, Khwaja Nassem Gold Plaza, Soha Bazar Rang Mehal,, Walled City of Lahore, Lahore, 54950, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 9 pm",
+      "hours": "Open · Closes 9 pm",
+      "operating_hours": {
+        "wednesday": "11 am–9 pm",
+        "thursday": "11 am–9 pm",
+        "friday": "11 am–9 pm",
+        "saturday": "11 am–9 pm",
+        "sunday": "Closed",
+        "monday": "11 am–9 pm",
+        "tuesday": "11 am–9 pm"
+      },
+      "phone": "+92 300 7660141",
+      "extensions": [
+        {
+          "accessibility": [
+            "Wheelchair-accessible entrance"
+          ]
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Intelliscence - Software Development Company / Software House",
+      "place_id": "ChIJuTGs1fcEGTkRBQ8gv-dA03s",
+      "data_id": "0x391904f7d5ac31b9:0x7bd340e7bf200f05",
+      "data_cid": "8922546650839256837",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x391904f7d5ac31b9%3A0x7bd340e7bf200f05&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x391904f7d5ac31b9%3A0x7bd340e7bf200f05&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.483287699999998,
+        "longitude": 74.2882619
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJuTGs1fcEGTkRBQ8gv-dA03s",
+      "provider_id": "/g/1tdghncd",
+      "rating": 4.6,
+      "reviews": 77,
+      "type": "Software company",
+      "types": [
+        "Software company"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company"
+      ],
+      "address": "Office No 04, Ground Floor, Ross Resedentia, Canal Rd, Quaid-i-Azam Campus, Lahore, 54600, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 6 pm",
+      "hours": "Open · Closes 6 pm",
+      "operating_hours": {
+        "wednesday": "9 am–6 pm",
+        "thursday": "9 am–6 pm",
+        "friday": "9 am–6 pm",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "monday": "9 am–6 pm",
+        "tuesday": "9 am–6 pm"
+      },
+      "phone": "+92 345 4090775",
+      "website": "https://www.intelliscence.com/",
+      "extensions": [
+        {
+          "service_options": [
+            "Online appointments",
+            "On-site services"
+          ]
+        }
+      ],
+      "service_options": {
+        "online_appointments": true,
+        "on_site_services": true
+      },
+      "user_review": "\"A well reputed software house, satisfied with their services\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFTgnj5_8QZIWrVS5KQ7r7feRbIA7JGEIHebQ9oYDbYvKOI4_hzzbk-rMq6B8dMVcmw4uGo-JaPA2mgOVRvVndUUDh851I-4qiejwHdCSq_S6WNXm0aF0lJeLrcQO_Amhpi5JY=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/T0aPgnicHcRRboIwAADQE1WqgqCJH92YWpxiZeLYD5HStSptoUVJOKB38DYmvo_3fIi2re3McSoxHnCtecVulhmqVctUO6BaOry2gFpgHbTbkita_HB18fKA_OGjSRNvTXzj_7N9gZEfLb_wihVkqrOwyO7rGLu56PviCsymmXwE5SalsnNvSw2i0w6NJI_T_T1V5eEQisAbYuA2Z3bpVuVn0uTJ5Lj9lfC0gFXEvg0lcY6kqM9elM27IYQQiPcUqBfA00N7"
+    },
+    {
+      "position": 10,
+      "title": "TechAbout Private Limited",
+      "place_id": "ChIJ6x_WSHQGGTkRUA_Ur1lE0cE",
+      "data_id": "0x3919067448d61feb:0xc1d14459afd40f50",
+      "data_cid": "13966019071445307216",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x3919067448d61feb%3A0xc1d14459afd40f50&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x3919067448d61feb%3A0xc1d14459afd40f50&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.500090699999998,
+        "longitude": 74.43660779999999
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJ6x_WSHQGGTkRUA_Ur1lE0cE",
+      "provider_id": "/g/11hbbvj7jv",
+      "rating": 4.7,
+      "reviews": 72,
+      "type": "Software company",
+      "types": [
+        "Software company"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company"
+      ],
+      "address": "TechAbout HQ, 231 - B Main Boulevard, Commercial Broadway Sector B Phase 8 Defence Housing Authority, Lahore, 53000, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 7 pm",
+      "hours": "Open · Closes 7 pm",
+      "operating_hours": {
+        "wednesday": "10 am–7 pm",
+        "thursday": "10 am–7 pm",
+        "friday": "10 am–7 pm",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "monday": "10 am–7 pm",
+        "tuesday": "10 am–7 pm"
+      },
+      "phone": "+92 42 35692952",
+      "website": "https://www.techabout.com/",
+      "extensions": [
+        {
+          "service_options": [
+            "Online appointments",
+            "On-site services"
+          ]
+        },
+        {
+          "accessibility": [
+            "Assistive hearing loop",
+            "Wheelchair-accessible seating",
+            "Wheelchair-accessible toilet"
+          ]
+        },
+        {
+          "amenities": [
+            "Gender-neutral toilets"
+          ]
+        },
+        {
+          "planning": [
+            "Appointment required"
+          ]
+        },
+        {
+          "parking": [
+            "Free of charge street parking",
+            "Free parking lot",
+            "On-site parking"
+          ]
+        }
+      ],
+      "unsupported_extensions": [
+        {
+          "accessibility": [
+            "Wheelchair-accessible entrance"
+          ]
+        }
+      ],
+      "service_options": {
+        "online_appointments": true,
+        "on_site_services": true
+      },
+      "user_review": "\"The Software House is a very reliable partner.\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE9yZVbMSLbr0DC5s2lykk9caExwAczGkBKaGRCh5AtmFdW2RfWczr2eA4BRZ46Rr67NoHL5PHY7-MBs38vIOdVFz54DFinf_hgFkAw4vnhMd5_rhdDoeee8LJ_asrHsIYbSZZbwVq8eN3M=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/Gzz9NHicHcTBboIwGADgJ6owoIomOxQR0QEqJhi5ECiVmmKr_atMXnLnvc2SfYfv94cbc4eFZfXcnXRKdT17AtNUScOkmVB1s7o7IAoILLLPDoKs5u-yaNJj0mg7XGJw-rcQc1qvvgdCx7UIvup1vuSYmFvUnpz8cqKjdhjxgrz0prmezjIVJ3gfn2coDcD1X5tdW0Qj9sLoKi8V7yJBBu8ledriSvM2VIwxP9lWNegYNufmWJbNUDx8lrnp5_Bh2zbi_1Mk_wBak0bv"
+    },
+    {
+      "position": 11,
+      "title": "Whetstonez - software company in Lahore",
+      "place_id": "ChIJw1nWhGUFGTkRmMd97Z5mmcI",
+      "data_id": "0x3919056584d659c3:0xc299669eed7dc798",
+      "data_cid": "14022351747570059160",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x3919056584d659c3%3A0xc299669eed7dc798&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x3919056584d659c3%3A0xc299669eed7dc798&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.499773899999997,
+        "longitude": 74.3562031
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJw1nWhGUFGTkRmMd97Z5mmcI",
+      "provider_id": "/g/11j6_z5w1d",
+      "rating": 4.6,
+      "reviews": 31,
+      "type": "Software company",
+      "types": [
+        "Software company",
+        "Marketing agency",
+        "Website designer"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company",
+        "marketing_agency",
+        "website_designer"
+      ],
+      "address": "109, Block K Gulberg III, Lahore, 54660, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 7 pm",
+      "hours": "Open · Closes 7 pm",
+      "operating_hours": {
+        "wednesday": "10 am–7 pm",
+        "thursday": "10 am–7 pm",
+        "friday": "Closed",
+        "saturday": "Closed",
+        "sunday": "10 am–7 pm",
+        "monday": "Closed",
+        "tuesday": "10 am–7 pm"
+      },
+      "phone": "+92 42 35773450",
+      "website": "https://whetstonez.com/software-company-lahore/",
+      "extensions": [
+        {
+          "service_options": [
+            "Online appointments",
+            "On-site services"
+          ]
+        },
+        {
+          "planning": [
+            "Appointment required"
+          ]
+        }
+      ],
+      "service_options": {
+        "online_appointments": true,
+        "on_site_services": true
+      },
+      "user_review": "\"Best working team & excellent management.\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHSf7E_nItMw_bEsFhyHc3nM-R36D12diy1mujcmuPI578fvDMcbmmNoQR8bGqKft3VR3g0MHOzpgpbSShA3HFjo7mzy63V62TlVbtUfRWn3pqTRnOAMJ9mX394tZLTc-gtCLIZMA=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/_U8HCXicHcTbTsIwGADgJyrb-HUDEy8aATekHLo5DTckrVsLrgfsP8l4Qx_BtyHhu_j-_zSiD09R1GkYKedU1_Sh-ZHOYmNxJJ2JlA9EBhIiul3vvmlettn8YAtkl4OYh4UecgmWEQ7pLBl_HYfE9Cdp-m3xmE3a3xmTwpi12_GJeD2_tQg1BxWzfHP1youy1BTyxcll5jqkUKfjqqsFvrf8w4I_V9xuKFtOzSdMH3C_qiRR-LIq9ow-X5I4jom-L4m9AdWERLY"
+    },
+    {
+      "position": 12,
+      "title": "Olumi Tech - Lahore software house",
+      "place_id": "ChIJLdD4RAAFGTkRwtnq3Hp5WSc",
+      "data_id": "0x3919050044f8d02d:0x2759797adcead9c2",
+      "data_cid": "2835431009005787586",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x3919050044f8d02d%3A0x2759797adcead9c2&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x3919050044f8d02d%3A0x2759797adcead9c2&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.489254199999998,
+        "longitude": 74.368209
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJLdD4RAAFGTkRwtnq3Hp5WSc",
+      "provider_id": "/g/11w35908v3",
+      "rating": 5,
+      "reviews": 99,
+      "type": "Software company",
+      "types": [
+        "Software company",
+        "Advertising agency",
+        "Branding agency",
+        "E commerce agency",
+        "Graphic designer",
+        "Internet marketing service",
+        "Marketing agency",
+        "Marketing consultant",
+        "Website designer"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company",
+        "advertising_agency",
+        "branding_agency",
+        "e_commerce_agency",
+        "graphic_designer",
+        "internet_marketing_service",
+        "marketing_agency",
+        "marketing_consultant",
+        "website_designer"
+      ],
+      "address": "1566, 124 Walton Rd, Madina, Lahore, 54000, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open 24 hours",
+      "hours": "Open 24 hours",
+      "operating_hours": {
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours"
+      },
+      "phone": "+92 316 8844669",
+      "website": "http://www.olumitech.com/",
+      "extensions": [
+        {
+          "service_options": [
+            "Online appointments",
+            "On-site services"
+          ]
+        },
+        {
+          "accessibility": [
+            "Wheelchair-accessible seating"
+          ]
+        },
+        {
+          "amenities": [
+            "Gender-neutral toilets"
+          ]
+        },
+        {
+          "planning": [
+            "Appointment required"
+          ]
+        },
+        {
+          "parking": [
+            "Free multi-storey car park",
+            "Free of charge street parking",
+            "Free parking lot",
+            "On-site parking"
+          ]
+        }
+      ],
+      "service_options": {
+        "online_appointments": true,
+        "on_site_services": true
+      },
+      "user_review": "\"Their expertise in software development and innovation is unmatched.\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFeTXmdmZ8GzqxyQPUiYSbrCL7MMsptZpSiM5Vy7juKz_xLpHCIbq8kcRdPvnca944ebvebjyvlXF7E-rs_bUgf3xOdkq5JeZig1HLZO0DQ_bu76FDc02-5DGOG1p9sDAWtUixB=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/2aTVsnicHcRLjoIwAADQE1WKiqiJCwYEPyCgg-OwIbbUgvwKLQhe0DN4GxPf4r1fiRCMLyUpTyYjWlU0Jy0nDa5KQUoxwlUhUcYB5oBLmnfwM80kv5ciLsK59az7wfeC9P-EGt1WHYczEbJT6ijnQb23-2fU22yjb1E9z_Ax9roSXxfTKUEdQfehyy-mugYNj1BAb5PejbNa2ZEwpfLGDl1o-BFq1ZlpYDgGimG5lswW3ND-RJD2P6uHDCEEyXcMyg8F7EVg"
+    },
+    {
+      "position": 13,
+      "title": "Arban Tech Software House (pvt) Ltd.",
+      "place_id": "ChIJg_y32hobGTkR-8YAaHzi6BE",
+      "data_id": "0x39191b1adab7fc83:0x11e8e27c6800c6fb",
+      "data_cid": "1290530317190350587",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x39191b1adab7fc83%3A0x11e8e27c6800c6fb&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x39191b1adab7fc83%3A0x11e8e27c6800c6fb&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.4730048,
+        "longitude": 74.3020128
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJg_y32hobGTkR-8YAaHzi6BE",
+      "provider_id": "/g/11c6fkccd2",
+      "rating": 4.8,
+      "reviews": 46,
+      "type": "Software company",
+      "types": [
+        "Software company",
+        "Website designer",
+        "Web hosting company"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company",
+        "website_designer",
+        "web_hosting_service"
+      ],
+      "address": "Office # 7, 3rd fl, Madina Heights, Bl E, Johar Town, Lahore, Pakistan, Or, Just Call And Select Meeting Place, Block E Phase 1 Johar Town, Lahore, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open 24 hours",
+      "hours": "Open 24 hours",
+      "operating_hours": {
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours"
+      },
+      "phone": "+92 318 0910776",
+      "website": "http://arbantech.com/",
+      "extensions": [
+        {
+          "service_options": [
+            "Online appointments"
+          ]
+        },
+        {
+          "planning": [
+            "Appointment required"
+          ]
+        },
+        {
+          "parking": [
+            "On-site parking",
+            "Paid multi-storey car park",
+            "Paid parking lot",
+            "Paid street parking"
+          ]
+        }
+      ],
+      "unsupported_extensions": [
+        {
+          "service_options": [
+            "On-site services"
+          ]
+        },
+        {
+          "accessibility": [
+            "Assistive hearing loop",
+            "Wheelchair-accessible seating",
+            "Wheelchair-accessible toilet"
+          ]
+        }
+      ],
+      "service_options": {
+        "online_appointments": true,
+        "on_site_services": false
+      },
+      "user_review": "\"The reaction to our new web site has been overwhelmingly positive;\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAExQYfHHQTC2lcbsnYlngS-CQNZhGE56LlDZq2iuAhb-PT4hhfpfr3ci2j8XrSHgS1VjpYFhlVUomedPU216-nmbrlnCrKTEepFQNNpL5Fx2aDd3IZDXv0AvegtDQEeoYWoWfA=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/QB59U3icHcTbDoIgAADQLyIVy7W2HpiXbDUn00p9S0KwEAjo8oX9Q3_T1nk43w93TtuV5wkezphSTNCHpYYo6ah0M6Imj2kLiAXWQ2WBbyh943bIc1zHUJDeylZIVoEYFx3fpItoL5LuDscH4j0o6znngx5MSEZ4XTamylkVHK-6zbg4HtREL-UBBhGQU2-EjM2uTqnOcFHo_SJ7w3NyCbdd0jx99KTMJTilqj2p04DWr8D3fcD_EyB_H7hEcw"
+    },
+    {
+      "position": 14,
+      "title": "Toheed Soft - Software House",
+      "place_id": "ChIJAWOBB0sbGTkRJ2jhqCketPg",
+      "data_id": "0x39191b4b07816301:0xf8b41e29a8e16827",
+      "data_cid": "17920981981489883175",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x39191b4b07816301%3A0xf8b41e29a8e16827&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x39191b4b07816301%3A0xf8b41e29a8e16827&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.5561711,
+        "longitude": 74.3395733
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJAWOBB0sbGTkRJ2jhqCketPg",
+      "provider_id": "/g/11bv383g0m",
+      "rating": 4.9,
+      "reviews": 241,
+      "type": "Software company",
+      "types": [
+        "Software company"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company"
+      ],
+      "address": "G2-3, Davis Hytes, 38 Davis Road, Garhi Shahu, Lahore, 54000, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 8 pm",
+      "hours": "Open · Closes 8 pm",
+      "operating_hours": {
+        "wednesday": "11 am–8 pm",
+        "thursday": "11 am–8 pm",
+        "friday": "11 am–8 pm",
+        "saturday": "11 am–8 pm",
+        "sunday": "Closed",
+        "monday": "11 am–8 pm",
+        "tuesday": "11 am–8 pm"
+      },
+      "phone": "+92 42 36305016",
+      "website": "https://www.toheedsoft.com/",
+      "user_review": "\"The software is very user-friendly, fast, and reliable for daily operations.\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEGegzC60fhyty59p4PBq2qxUVh_Qd1uYUKEm5TnIqykOnxtL1G4OnleKefqJ9eyN-7U__c7vy5vurRa-cKyaPuF4w8lKas7DEySUe9bN8LhSBCP9X6fFWS2HUVt9pDOrZbG7_W=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/TD8xEHicHcRJDoIwAADAF1VAWayJBwRExQCKdbsQrIUmYllawPpB3-BvTJzDfD9UiJrPFKWkk1FRVUVJOk5aXDFBmBjh6qkUNQeYA67Ycbh72J5PirdjqjmVQhqw1uNFM25e6EjT3V3rLijwnsaBrRv5iNhLbDVfj1hJApI3G0hkCCyUptjqpdF37T4DOJBZ3C31YVoGGbdcTyaIwFs43dJk4cTwbObLUzJeoaOAtRu115tvpaf5oKmqCuh_DNgPmfxEvQ"
+    },
+    {
+      "position": 15,
+      "title": "TechnoLyte Software House - Top IT Agency",
+      "place_id": "ChIJp57txaQFGTkRCRSkTCVamNk",
+      "data_id": "0x391905a4c5ed9ea7:0xd9985a254ca41409",
+      "data_cid": "15679381218936493065",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x391905a4c5ed9ea7%3A0xd9985a254ca41409&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x391905a4c5ed9ea7%3A0xd9985a254ca41409&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.5278276,
+        "longitude": 74.34937339999999
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJp57txaQFGTkRCRSkTCVamNk",
+      "provider_id": "/g/11nft6rh_0",
+      "rating": 5,
+      "reviews": 14,
+      "type": "Software company",
+      "types": [
+        "Software company",
+        "Computer support and services",
+        "Consultant",
+        "E-commerce service",
+        "Technology park"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company",
+        "computer_support_and_services",
+        "consultant",
+        "e_commerce_service",
+        "technology_park"
+      ],
+      "address": "M1-19, Mega Tower, Gulberg 2, Lahore, 54000, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open 24 hours",
+      "hours": "Open 24 hours",
+      "operating_hours": {
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "12–9 pm",
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours"
+      },
+      "phone": "+92 307 4914979",
+      "website": "https://technolyte.com/",
+      "extensions": [
+        {
+          "service_options": [
+            "Online appointments",
+            "On-site services"
+          ]
+        },
+        {
+          "accessibility": [
+            "Wheelchair-accessible entrance",
+            "Wheelchair-accessible seating",
+            "Wheelchair-accessible toilet"
+          ]
+        },
+        {
+          "planning": [
+            "Appointment required"
+          ]
+        },
+        {
+          "parking": [
+            "Free multi-storey car park",
+            "Free of charge street parking",
+            "Free parking lot",
+            "On-site parking"
+          ]
+        }
+      ],
+      "service_options": {
+        "online_appointments": true,
+        "on_site_services": true
+      },
+      "user_review": "\"the best software agency I have found so far in pakistan.\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAELBTmypv7Hc7spW53AXNg_VsgJvGvxw2AqPop-C5ZHtgXUieR9UJCZghn5d-0D18hUoyCN5rRUUcS48S6cdjX9FeO8Gg-K4Cf9wqAS_e1d8p6FnyyQdXq8YSD75aZ2_lmFa_2_=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/1M1d2XicHcTbboIwAADQL6pctFKW-NDh0LgFL1jHeGlMqa0KbbEdyBf6Df6NiefhPB_SOWM_PK-W45HQWtT83_Ib08px5UZMN54wFjALrIc32faKv34-981gumjJImt-4RgXmaAHK1bdorv3IW432oAElksnCnLmu5isklJIBSvgzwMkiR6SDN52hLB8gvIpqy5FnPI1WgjwPUlOcd_inPKgQmaaqmHYVkWL_vJ5BI9lSOsmPdKQzvrA930g3zOgXihJQ4s"
+    },
+    {
+      "position": 16,
+      "title": "Contour Software Pvt. Ltd",
+      "place_id": "ChIJUfK25bsFGTkRr0TuBUkF1xU",
+      "data_id": "0x391905bbe5b6f251:0x15d7054905ee44af",
+      "data_cid": "1573732405979530415",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x391905bbe5b6f251%3A0x15d7054905ee44af&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x391905bbe5b6f251%3A0x15d7054905ee44af&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.511664,
+        "longitude": 74.3419303
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJUfK25bsFGTkRr0TuBUkF1xU",
+      "provider_id": "/g/11j7bt9_hp",
+      "rating": 4.8,
+      "reviews": 156,
+      "type": "Software company",
+      "types": [
+        "Software company"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company"
+      ],
+      "address": "12th Floor, Askari Corporate Tower, 75, Block D1 Gulberg III, Lahore, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 12 am",
+      "hours": "Open · Closes 12 am",
+      "operating_hours": {
+        "wednesday": "10 am–12 am",
+        "thursday": "10 am–12 am",
+        "friday": "10 am–12 am",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "monday": "10 am–12 am",
+        "tuesday": "10 am–12 am"
+      },
+      "phone": "+92 42 35788961",
+      "website": "http://contour-software.com/",
+      "extensions": [
+        {
+          "accessibility": [
+            "Wheelchair-accessible car park",
+            "Wheelchair-accessible entrance"
+          ]
+        }
+      ],
+      "user_review": "\"Lush place for software development\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEJh3W3eK0q6zO7NTpJxwobTpSyQL7hcioV4sazZ00Bp16H6KyOOjbhctMnUS3RQsoFxWweFkQELWesFtn7qN4391WISVad_mvnmsC7rcxBbAy5w_uoE4MX7oahUHxwePse4vw=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/fQj6p3icHcTRboIwFADQLwJKymg08QEXiIqCDJVlLwRqQzelt3qrBT9w_-DfmHgezvNfGqNx6nlnSd0OoDuLG4orB2WEMi6H3us0Ohwd9KJtVpyieCVpRUVKLuEjZ9lOrwYL7U6XY7Fmkv_CIcDm8UPIXPvhIkzHPP9rJTcbtS_pV4GQDJUVyamI15XAxCh2yQI68atleWiOdX9XPX6yKx_mbTR-2PoGcbD5ZtDI_WKwYosiuNuZ9QkhjnzPHfUCSIRFiw"
+    },
+    {
+      "position": 17,
+      "title": "tkxel",
+      "place_id": "ChIJkaKqyk4EGTkRjSqb-kCv3b4",
+      "data_id": "0x3919044ecaaaa291:0xbeddaf40fa9b2a8d",
+      "data_cid": "13753341530676603533",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x3919044ecaaaa291%3A0xbeddaf40fa9b2a8d&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x3919044ecaaaa291%3A0xbeddaf40fa9b2a8d&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.4958019,
+        "longitude": 74.3355443
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJkaKqyk4EGTkRjSqb-kCv3b4",
+      "provider_id": "/g/11bwf81xwn",
+      "rating": 4.5,
+      "reviews": 467,
+      "type": "Software company",
+      "types": [
+        "Software company"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company"
+      ],
+      "address": "22/L, Main Ferozepur Road, Block L Gulberg III, Lahore, 54600, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 7 pm",
+      "hours": "Open · Closes 7 pm",
+      "operating_hours": {
+        "wednesday": "10 am–7 pm",
+        "thursday": "10 am–7 pm",
+        "friday": "10 am–7 pm",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "monday": "10 am–7 pm",
+        "tuesday": "10 am–7 pm"
+      },
+      "phone": "+92 42 38020001",
+      "website": "https://www.tkxel.com/",
+      "extensions": [
+        {
+          "service_options": [
+            "On-site services"
+          ]
+        },
+        {
+          "accessibility": [
+            "Wheelchair-accessible car park",
+            "Wheelchair-accessible entrance"
+          ]
+        }
+      ],
+      "service_options": {
+        "on_site_services": true
+      },
+      "user_review": "\"Highly recommended for anyone looking for dependable tech partners\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAELLDd_Ql2wSm_CjmNi9g2aUGFCpk61kXHHuVF84flfqSUg9EPlwxY_aLpbjjrCmf-plI3FBF_kh8UnxbwdKsqQQY33GSnV7_BGoSA7YwLJTwHiaO691eMVxbkPV87W_tGB91PE=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/d5GF3XicHcRLjoIwAADQE5WPGAETF4B8nEGFIMywavgWaWmrrSk39AzeZpJ5i_d5T1Jysdd1MlkaYgyR4SWGZ8eoHKjUOrboiAvQCSB0L7vk2AvT9NjDnGxUscBgXi53F22aMo4Cjncm_k2SVxU525GMj6JEbpgRtdawSXk7z89gGQEnJyvyI4gnp6Rrq_pv8cjz2rLiglY29GNWeHat0q-bSu7Ndeeaw7laW5xVjv0DZey7ZhYelGkYBpj-7wD9A2aLRDw"
+    },
+    {
+      "position": 18,
+      "title": "Visnext Software Solutions, Lahore",
+      "place_id": "ChIJ55Pwe7wFGTkR3FnVU76oQHU",
+      "data_id": "0x391905bc7bf093e7:0x7540a8be53d559dc",
+      "data_cid": "8448938436350794204",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x391905bc7bf093e7%3A0x7540a8be53d559dc&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x391905bc7bf093e7%3A0x7540a8be53d559dc&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.5324374,
+        "longitude": 74.339923
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJ55Pwe7wFGTkR3FnVU76oQHU",
+      "provider_id": "/g/11gxg8rw1v",
+      "rating": 4.3,
+      "reviews": 84,
+      "type": "Software company",
+      "types": [
+        "Software company"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company"
+      ],
+      "address": "1st floor, awais chamber, Plot no.1C5, Sikandar Ali Malhi Rd, Canal Park Gulberg 2, Lahore, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open · Closes 7 pm",
+      "hours": "Open · Closes 7 pm",
+      "operating_hours": {
+        "wednesday": "9 am–7 pm",
+        "thursday": "9 am–7 pm",
+        "friday": "9 am–7 pm",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "monday": "9 am–7 pm",
+        "tuesday": "9 am–7 pm"
+      },
+      "phone": "+92 42 35752867",
+      "website": "http://visnext.com/",
+      "user_review": "\"Good Experience\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHeAvlfQHFYGT3smpoQNYw1kEAich7JgWj_ue26pOjdPee5rZc85ckk--DeavEjkrQ15QTl2R1C9HqySBxgfZCu9r7p_Hd9r4DSsCBd4g9PKF4aji847xn0elQgMdcVLLEv23oG=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/x3P1wnicHcRLDoIwFADAE1X-IiYuAFHilyrR4MaY8izSSmsLqCf0DN7GxFnM91O1rdRjw-CVM6BCUA6dBkVE00LTDoi4G1RqRDTSRphtMAtTCHt-xemsmOeOvkuBN8XTYkl4I5W_oMf63IE9lNu6zAA8dSIjjzCG0BQufVIzhS0P59zeWXGQPt776EWvp7gLlC_PaRkod7rXcVS6NMiWM_dS30au_2pM4JiuS3JYrZLedsR88rRM00TVf4KaH1qRRAA"
+    },
+    {
+      "position": 19,
+      "title": "PETSAAL TECHNOLOGIES PVT LTD | Best Software House | IT Solution | ERP CRM Development",
+      "place_id": "ChIJL75UoZ4FGTkRoq60E5w7F1E",
+      "data_id": "0x3919059ea154be2f:0x51173b9c13b4aea2",
+      "data_cid": "5843204583068053154",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x3919059ea154be2f%3A0x51173b9c13b4aea2&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x3919059ea154be2f%3A0x51173b9c13b4aea2&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.493767899999998,
+        "longitude": 74.42930559999999
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJL75UoZ4FGTkRoq60E5w7F1E",
+      "provider_id": "/g/11g0z715q1",
+      "rating": 4.6,
+      "reviews": 20,
+      "type": "Software company",
+      "types": [
+        "Software company",
+        "Business development service",
+        "Design agency",
+        "Desktop publishing service",
+        "Internet marketing service",
+        "Marketing agency",
+        "Website designer"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company",
+        "business_development_service",
+        "design_agency",
+        "desktop_publishing_service",
+        "internet_marketing_service",
+        "marketing_agency",
+        "website_designer"
+      ],
+      "address": "2nd Floor, of TecVezoto, 1.2 Km From Netsol Avenue, opposite Ring Raod, Gohawa DHA Phase 8, Lahore, 54810, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Closed · Opens 4 pm",
+      "hours": "Closed · Opens 4 pm",
+      "operating_hours": {
+        "wednesday": "4–10 pm",
+        "thursday": "4–10 pm",
+        "friday": "4–10 pm",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "monday": "4–10 pm",
+        "tuesday": "4–10 pm"
+      },
+      "phone": "+92 333 5849688",
+      "website": "https://petsaaltech.com/",
+      "extensions": [
+        {
+          "service_options": [
+            "Online appointments",
+            "On-site services"
+          ]
+        },
+        {
+          "amenities": [
+            "Gender-neutral toilets"
+          ]
+        },
+        {
+          "parking": [
+            "Free of charge street parking",
+            "Free parking lot",
+            "On-site parking"
+          ]
+        }
+      ],
+      "service_options": {
+        "online_appointments": true,
+        "on_site_services": true
+      },
+      "user_review": "\"We came to learn a lot of new things related to web development.\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF_QRYx5MDCcllthIYU__eI8ed-yvyfodu0yCfULvNT-IFlapfKLBGJrYL-qfT_PlUTzh29bfx_DV0Q5xrMHfX863QG-AHWkZNReQEk0QeO8bdhJp7gY3aVBbNDXVSHZAGCT6e9=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/duRSGXicHcRdToMwAADgE3VUCchM9sBAfiZDOgGBl2aUliZUirRj4AU9g7cx8Xv4fn-41pN6NgzBzV0vZS_oTdGZyFHTUe-I_DT6SQGigDLcLEWDG2B0qVfr7HtECM3jusCYxg7twLZsTHY3uHmsSJY0B3EgrhN7TY7haa4T8MVynIki_-aP-5at2C8hstb5HLHKsU0UAjf6GJr0QtHLABF9c9qOn6anvjav5bFN_ap8jxo39HKb7g_3Bwgh4P8TMP4BcFdD1Q"
+    },
+    {
+      "position": 20,
+      "title": "GenXe Technologies",
+      "place_id": "ChIJO2H-zNcDGTkRl2QNuoX-DRU",
+      "data_id": "0x391903d7ccfe613b:0x150dfe85ba0d6497",
+      "data_cid": "1517148499799270551",
+      "reviews_link": "https://serpapi.com/search.json?data_id=0x391903d7ccfe613b%3A0x150dfe85ba0d6497&engine=google_maps_reviews&hl=en",
+      "photos_link": "https://serpapi.com/search.json?data_id=0x391903d7ccfe613b%3A0x150dfe85ba0d6497&engine=google_maps_photos&hl=en",
+      "gps_coordinates": {
+        "latitude": 31.514794,
+        "longitude": 74.34382389999999
+      },
+      "place_id_search": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&place_id=ChIJO2H-zNcDGTkRl2QNuoX-DRU",
+      "provider_id": "/g/11bwm6q83l",
+      "rating": 4.9,
+      "reviews": 249,
+      "type": "Software company",
+      "types": [
+        "Software company",
+        "Marketing agency",
+        "Website designer",
+        "Web hosting company"
+      ],
+      "type_id": "software_company",
+      "type_ids": [
+        "software_company",
+        "marketing_agency",
+        "website_designer",
+        "web_hosting_service"
+      ],
+      "address": "Office # 36-37F, First Floor Gulberg Center, 84-D1 Main Boulevard Gulberg, Block D1 Gulberg III, Lahore, 54660, Pakistan",
+      "country": "Pakistan",
+      "open_state": "Open 24 hours",
+      "hours": "Open 24 hours",
+      "operating_hours": {
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours"
+      },
+      "phone": "+92 300 5624325",
+      "website": "https://genxe.com.pk/",
+      "extensions": [
+        {
+          "service_options": [
+            "Online appointments",
+            "On-site services"
+          ]
+        }
+      ],
+      "service_options": {
+        "online_appointments": true,
+        "on_site_services": true
+      },
+      "user_review": "\"GENEX Software Company exceeded all my expectations!\"",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEQvKVdbCvqKbXR6iGxBhJvZDQwg1aOuZBH3GkCwo8tyLW6jI5BKMJPO4cUb78LusxSqJo5G0UlH3FgjyNVjsvfNIUHcXU1A36gvZQs0YD-59JbwwNjE12XGLbwd7Hr7kbSHK4LI1jLpwLJ=w1000-h1000-c-n",
+      "serpapi_thumbnail": "https://serpapi.com/images/url/Jz1Q7HicHcTRVoIwAADQL5psIWCd0wOoMcZCyYMRb23SaBBDNzb9yp79m87pPtz7b2fMpJ88b-j8hVBKDO2s2wtXo2lHs-DqxxOTBlwD7cX7ouzjbWnz44mt7Tln9Vv4nV6TjthmUzqBPndzk2A_7ddOrcyNvocyC5L8lex3S16xaEVnfT2ciQpSWA3YfxHyVhyltl9FVmFeVyj2Q2GbUsOPDQgeCXOukFv0UKeUuVOEL1HPDjhf0gxJOjlKnh2CEILufw7GP3bjRks"
+    }
+  ],
+  "serpapi_pagination": {
+    "next": "https://serpapi.com/search.json?engine=google_maps&google_domain=google.com&hl=en&q=software+houses+in+Lahore%2C+Pakistan&start=20&type=search"
+  }
+}
